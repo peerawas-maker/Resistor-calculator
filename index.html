@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>โปรแกรมคำนวณค่าตัวต้านทาน</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator-container">
+        <h1>เครื่องคำนวณรหัสสีตัวต้านทาน</h1>
+        
+        <div class="band-selector">
+            <label><input type="radio" name="band-type" value="4" checked> 4 แถบสี</label>
+            <label><input type="radio" name="band-type" value="5"> 5 แถบสี</label>
+            <label><input type="radio" name="band-type" value="6"> 6 แถบสี</label>
+        </div>
+
+        <div class="resistor-body">
+            <div id="resistor-bands" class="resistor-bands"></div>
+        </div>
+        
+        <div id="result-container" class="result-container">
+            <h2>ผลการคำนวณ</h2>
+            <p id="result-text">เลือกแถบสีเพื่อดูผลลัพธ์</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

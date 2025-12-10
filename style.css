@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #dd6c6c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.calculator-container {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+   box-shadow: 0 4px 12px rgba(52, 27, 27, 0.1);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.band-selector {
+    margin-bottom: 20px;
+}
+
+.band-selector label {
+    margin: 0 15px;
+    font-size: 1.1em;
+    cursor: pointer;
+}
+
+.resistor-body {
+    background-color: #fbdcdc; 
+    /* border: 2px solid #d4b881; */
+    border-radius: 15px;
+    padding: 30px 20px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.resistor-bands {
+    display: flex;
+    gap: 40px; 
+}
+
+.band-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.band-container label {
+    font-size: 0.8em;
+    margin-bottom: 5px;
+    color: #454545;
+}
+
+.color-select {
+    width: 60px;
+    height: 100px;
+    border: 2px solid #ccc;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    cursor: pointer;
+    border-radius: 3px;
+    background-color: #fff;
+}
+
+
+
+.result-container {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #e9f5ff;
+    border-radius: 8px;
+}
+
+#result-text {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #0056b3;
+}
